@@ -1,0 +1,111 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Harvest Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container header__content">
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__link">How It Works</li>
+                    <li class="header__link">Fruits</li>
+                    <li class="header__link">Contacts</li>
+                </ul>
+            </nav>
+            <div class="header__wrapper">
+                <span class="header__title">fresh harvest box</span>
+                <img src="./assets/icons/cube.svg" alt="Cube" class="header__logo">
+            </div>
+            <div class="header__wrapper">
+                <img src="./assets/icons/cart.svg" alt="Cart" class="header__cart">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="order-steps">
+            <div class="order-steps__header">
+                <h2 class="order-steps__title">To order your fruit basket, simply follow these easy steps</h2>
+                <p class="order-steps__text">
+                    Our baskets are assembled with care and delivered straight to your doorstep...
+                </p>
+            </div>
+            <div class="order-steps__content">
+                <div class="step-card">
+                    <button class="step-btn step-btn--red">First Step</button>
+                    <span class="step-text">Just choose the fruit you want to order by clicking on the checkboxes next to it.</span>
+                </div>
+                <div class="step-card">
+                    <button class="step-btn step-btn--green">Second Step</button>
+                    <span class="step-text">Click on the basket and fill out the form.</span>
+                </div>
+                <div class="step-card">
+                    <button class="step-btn step-btn--yellow">Third Step</button>
+                    <span class="step-text">Sit back and relax! Your fresh fruit basket will be delivered.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="modal-order">
+            <button class="modal-close">&times;</button>
+            <h2 class="modal-title">YOUR ORDER</h2>
+
+            <div class="cards-grid">
+                <div class="fruit-card red">
+                    <div class="fruit-card__header">
+                        <div>
+                            <h3>Strawberry Basket</h3>
+                            <span>Plant</span>
+                        </div>
+                        <input type="checkbox" class="fruit-checkbox" checked>
+                    </div>
+                    <img src="./assets/icons/ban1.svg" alt="Strawberry" class="fruit-img">
+                </div>
+
+                <div class="fruit-card yellow">
+                    <div class="fruit-card__header">
+                        <div>
+                            <h3>Apple Basket</h3>
+                            <span>Plant</span>
+                        </div>
+                        <input type="checkbox" class="fruit-checkbox">
+                    </div>
+                    <img src="./assets/icons/ban2.svg" alt="Apple" class="fruit-img">
+                </div>
+
+                <div class="fruit-card green">
+                    <div class="fruit-card__header">
+                        <div>
+                            <h3>Fruits Basket</h3>
+                            <span>Plant</span>
+                        </div>
+                        <input type="checkbox" class="fruit-checkbox">
+                    </div>
+                    <img src="./assets/icons/ban3.svg" alt="Fruits" class="fruit-img">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <form class="order-form">
+                    <input class="input-field" type="text" placeholder="Enter full name...">
+                    <input class="input-field" type="email" placeholder="Enter email...">
+                    <input class="input-field" type="text" placeholder="Enter card..">
+                    <textarea class="input-field textarea-field" placeholder="Enter comments..."></textarea>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+                <div class="form-image">
+                    <img src="./assets/icons/ban4.svg" alt="Order Illustration">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
