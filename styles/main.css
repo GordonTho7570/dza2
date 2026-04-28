@@ -89,3 +89,74 @@ body {
     .form-section { gap: 20px; }
 }
 
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .fruit-card {
+        height: 120px;
+        flex-direction: row;
+        align-items: center;
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    .fruit-card__header {
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        text-align: left;
+    }
+
+    .fruit-img {
+        width: 120px;
+        height: 100px;
+        object-fit: contain;
+        margin: 0;
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .fruit-checkbox {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+    }
+
+    .form-section {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .order-form {
+        width: 100%;
+    }
+
+    .form-image {
+        display: none;
+    }
+
+    .input-field {
+        padding: 14px 20px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    .modal-order {
+        padding: 20px 15px;
+    }
+
+    .modal-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+}
